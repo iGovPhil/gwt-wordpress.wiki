@@ -4,7 +4,7 @@ What you need:
 
 Notes:
 1. Please use PHP 7.3+ version to avoid errors https://github.com/iGovPhil/gwt-wordpress/issues/44#issuecomment-918790011
-2: If you have installation trouble, check if you have enough maximum `Script Execute Time`, `Memory Amount`, `Post Size`, `Upload Size` in your PHP configuration.
+2. If you have installation trouble, check if you have enough maximum `Script Execute Time`, `Memory Amount`, `Post Size`, `Upload Size` in your PHP configuration.
 
 That to do:
 1. Install WordPress (wp)
