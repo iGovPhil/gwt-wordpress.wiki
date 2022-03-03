@@ -1,0 +1,26 @@
+What you need:
+1. The latest WordPress from https://wordpress.org/download/ (Currently v5.9.1)
+2. The latest GWT for WordPress from https://github.com/iGovPhil/gwt-wordpress/releases (Currently v25.3.3)
+
+Notes:
+1. Please use PHP 7.3+ version to avoid errors https://github.com/iGovPhil/gwt-wordpress/issues/44#issuecomment-918790011
+2: If you have installation trouble, check if you have enough maximum `Script Execute Time`, `Memory Amount`, `Post Size`, `Upload Size` in your PHP configuration.
+
+That to do:
+1. Install WordPress (wp)
+> * Select Language
+> * Create Database (Server Side)
+> * Submit Database (Database Name, Username, Password, Database Host, Table Prefix)
+> * Run Installation
+> * Install WordPress (Site Title, Username, Password, Your Email, Search Engine Visibility)
+2. Install GWT for WordPress
+> * Login to your WordPress Admin /wp-login.php
+> * Go to Appearance -> Themes
+> * Click Add New Button
+> * Click Upload Theme Button
+> * Choose File and select the `gwt-wordpress-x.x.x.zip` file
+> * Install Now
+3. Activate GWT-Wordpress Theme
+> * Go to Appearance -> Themes
+> * GWT-WordPress should be listed
+> * Click the Activate Button
