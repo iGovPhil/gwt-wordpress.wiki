@@ -22,5 +22,6 @@ That to do:
 > * Install Now
 3. Activate GWT-Wordpress Theme
 > * Go to Appearance -> Themes
-> * GWT-WordPress should be listed
+> * GWT-Wordpress should be listed
 > * Click the Activate Button
+4. Customize GWT-Wordpress theme as required
