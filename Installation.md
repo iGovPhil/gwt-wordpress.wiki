@@ -8,7 +8,7 @@ Issues:
 1. Slider Image does not show when "A Static Page" is selected on Homepage Display Settings. see [#37](https://github.com/iGovPhil/gwt-wordpress/issues/37)
 
 Notes:
-1. Please use PHP 7.3+ version to avoid errors https://github.com/iGovPhil/gwt-wordpress/issues/44#issuecomment-918790011
+1. Please use PHP 7.3+ version to avoid errors [#44](https://github.com/iGovPhil/gwt-wordpress/issues/44#issuecomment-918790011)
 - PHP 7.4.32 works
 2. If you have installation trouble, check if you have enough maximum `Script Execute Time`, `Memory Amount`, `Post Size`, `Upload Size` in your PHP configuration.
 
