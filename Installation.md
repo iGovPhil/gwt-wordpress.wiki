@@ -1,6 +1,6 @@
 What you need:
 1. The latest WordPress from https://wordpress.org/download/ (Currently v5.9.1) 
--Works on WP v6.1
+- Works on WP v6.1
 2. The latest GWT for WordPress from https://github.com/iGovPhil/gwt-wordpress/releases (Currently v25.3.3)
 - The gwt-wordpress version 26.0.0 is STILL NOT considered as official so hold off on using it for now.
 
@@ -31,5 +31,4 @@ That to do:
 > * GWT-Wordpress should be listed
 > * Click the Activate Button
 4. Customize GWT-Wordpress theme as required
-
-_**This seems to be the most important. Set values on the Themes Options (/wp-admin/themes.php?page=govph-options) and error will go away.**_
+> * _**This seems to be the most important step. Set values on the Themes Options (/wp-admin/themes.php?page=govph-options) and error will go away.**_
