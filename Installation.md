@@ -31,4 +31,5 @@ That to do:
 > * GWT-Wordpress should be listed
 > * Click the Activate Button
 4. Customize GWT-Wordpress theme as required
-_**-- This seems to be the most important. Set values on the Themes Options (/wp-admin/themes.php?page=govph-options) and error will go away.**_
+
+_**This seems to be the most important. Set values on the Themes Options (/wp-admin/themes.php?page=govph-options) and error will go away.**_
