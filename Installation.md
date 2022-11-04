@@ -1,6 +1,7 @@
 What you need:
 1. The latest WordPress from https://wordpress.org/download/ (Currently v5.9.1) 
 2. The latest GWT for WordPress from https://github.com/iGovPhil/gwt-wordpress/releases (Currently v25.3.3)
+- The gwt-wordpress version 26.0.0 is STILL NOT considered as official so hold off on using it for now.
 
 Issues:
 1. Slider Image does not show when "A Static Page" is selected on Homepage Display Settings. see [#37](https://github.com/iGovPhil/gwt-wordpress/issues/37)
