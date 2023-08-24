@@ -12,7 +12,7 @@ Notes:
 -- Works on PHP 7.4.32
 2. If you have installation trouble, check if you have enough maximum `Script Execute Time`, `Memory Amount`, `Post Size`, `Upload Size` in your PHP configuration.
 
-That to do:
+What to do:
 1. Install WordPress (wp)
 > * Select Language
 > * Create Database (Server Side)
